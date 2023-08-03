@@ -70,7 +70,7 @@
 
 ![step 4](https://github.com/ohiienko-r/firebase-bububui/assets/109099364/ee35ba5d-cc60-4618-bacc-8e4eae626e85)
 
-5. Пам'ятаєте я просив вас зберегти та нікому не показувати дані для доступу до нашого додатку у Firebase (див. Акт перший, пункт 9)? Вони нарешті нам знадобляться. Робимо їм "Ctrl/Cmd + V" після наших з вами "import"ів:
+5. Пам'ятаєте я просив вас зберегти та нікому не показувати дані для доступу до нашого додатку у Firebase [(див. Акт перший, пункт 9)](https://github.com/ohiienko-r/firebase-bububui/wiki/Акт-перший-‐-Створення-власного-проекту)? Вони нарешті нам знадобляться. Робимо їм "Ctrl/Cmd + V" після наших з вами "import"ів:
 
 ![step 5](https://github.com/ohiienko-r/firebase-bububui/assets/109099364/08b813e9-8479-4ae1-bdf6-bbabdf170a96)
 
